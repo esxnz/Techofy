@@ -1,0 +1,1 @@
+\.next\nnode_modules\n.env.local\n.env.*.local\n.vercel\ndist\nbuild\n.DS_Store\n*.pem\n.git\n.gitignore\nnpm-debug.log\nyarn-debug.log\nyarn-error.log\n.idea\n.vscode\n*.swp\n*.swo\n*~\n.cache\nout\n.eslintcache\n.turbo\n
